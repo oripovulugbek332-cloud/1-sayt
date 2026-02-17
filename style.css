@@ -1,0 +1,869 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+header {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #272626;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+.menu {
+    display: flex;
+    
+    margin: 20px 0;
+    margin-left: 900px;
+    font-size: large;
+    
+
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+
+}
+.menu li {
+    margin: 15px;
+    
+}
+.menu a {
+    text-decoration: none;
+    color: #ffffff;
+}
+.btn {
+    display: flex;
+    margin: 20px;
+    margin-right: 50px;
+}
+.btn button {
+    margin: 5px;
+    justify-content: space-around;
+    border: none;
+    border-radius: 5px;
+    background-color: #272626;
+    color: #fffdfd;
+    font-size: medium;
+    cursor: pointer;
+}
+.anime-card {
+    position: relative;
+    width: 95%;
+   
+    
+}
+
+.anime-card img {
+    height: 100%;
+    width: 1190px;
+    border-radius: 15px;
+    justify-content: center;
+    margin-left: 160px;
+}
+
+.anime-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 1190px;
+    padding: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6); 
+    border-radius: 0 0 15px 15px;
+    margin-left: 160px;
+}
+
+.anime-info h2 {
+    margin: 0 0 10px;
+}
+
+.anime-info p {
+    margin: 0;
+}
+.anime-card button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+    font-size: medium;
+    cursor: pointer;
+}
+.anime-card button:hover {
+    background-color: orange;
+    cursor: pointer;
+    
+}
+.anime-info button {
+    margin-left: 20px;
+}
+.categories-btn {
+    width: 100%;
+    margin-top: 50px;
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #e4e2e200;
+    box-shadow: 1px 1px 5px rgba(31, 31, 29, 0);
+
+}
+.categories-btn button {
+    width: 100px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.all {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-left: 800px; 
+}
+.card1{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card2{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 770px;
+  margin-top: -590px;
+  
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card3{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 1150px;
+  margin-top: -590px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card4{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 400px;
+  margin-top: -600px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card5{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card6{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 400px;
+  margin-top: -590px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card7{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 770px;
+  margin-top: -590px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card8{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 1150px;
+  margin-top: -590px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card9{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.card10{
+  width: 300px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  width: 23%;
+  margin-left: 400px;
+  margin-top: -590px;
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.year {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.episode {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+  background: #000000a8;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.premium {
+  background: #00c896;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.btn2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.btn2 button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: #fffdfd;
+    font-size: medium;
+    cursor: pointer;
+}
+.content {
+   width: 100%;
+   height: 500px;
+    padding: 20px;
+    background: #010101;
+    border-radius: 5px;
+    margin-top: 20px;
+}
